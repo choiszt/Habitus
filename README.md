@@ -1,3 +1,5 @@
+
+
 <div align="center">
 
 <img src="assets/banner.svg" width="900" alt="Habitus">
@@ -82,6 +84,7 @@ habitus export --format claude      # → CLAUDE.md
 habitus export --format cursor      # → .cursorrules
 habitus export --format agents      # → AGENTS.md
 habitus export --format json        # → behavioral_profile.json
+habitus export --format claude --output CLAUDE.md  # write to a specific path
 ```
 
 ### 🧬 `.habitus` Memory — Knowledge That Compounds
